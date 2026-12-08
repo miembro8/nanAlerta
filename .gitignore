@@ -1,0 +1,10 @@
+# data de la competencia (Kaggle): no se sube
+data/*
+!data/README.md
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+app/cache/
+app/reportes/
+.wrangler/
+node_modules/

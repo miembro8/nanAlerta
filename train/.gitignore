@@ -1,0 +1,7 @@
+# copias que escribe submission_notebook.ipynb (el original está en app/modelo_final.py)
+modelo_final.py
+# salidas del modo entrenar
+prime_salida/
+pesos_entrenados/
+salidas/
+__pycache__/

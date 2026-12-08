@@ -1,0 +1,13 @@
+# Tema de la app "Ñan Alerta" (se lee al correr `streamlit run app/app.py` desde la raíz del repositorio)
+[theme]
+base = "dark"
+primaryColor = "#2BB3A3"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#111A2E"
+textColor = "#EEF3F8"
+borderColor = "#1E2A44"
+baseRadius = "10px"
+showWidgetBorder = true
+
+[browser]
+gatherUsageStats = false
