@@ -1,0 +1,12 @@
+[
+ {
+  "archivo": "hoy.json",
+  "etiqueta": "Hoy",
+  "ahora_txt": "mar 08/12 18:00"
+ },
+ {
+  "archivo": "2026-03-15.json",
+  "etiqueta": "Caso 15/03/2026",
+  "ahora_txt": "dom 15/03 07:00"
+ }
+]

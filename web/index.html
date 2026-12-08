@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ñan Alerta · huaicos y vías en el Callejón de Huaylas</title>
+<meta name="description" content="Alerta temprana de huaicos y cierre de vías en el Callejón de Huaylas (Áncash): GFS + IA a 3 km, semáforo por quebrada y por tramo para 72 horas.">
+<meta name="theme-color" content="#0B1220">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%232BB3A3'/%3E%3Cpath d='M10.3 5.9 4.8 15.5a1.6 1.6 0 0 0 1.4 2.4h11.6a1.6 1.6 0 0 0 1.4-2.4L13.7 5.9a2 2 0 0 0-3.4 0z' fill='none' stroke='%2306231F' stroke-width='1.8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+<link href="estilo.css" rel="stylesheet">
+</head>
+<body>
+<header class="top">
+  <div class="marca">
+    <div class="logo" aria-hidden="true"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#06231F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+    <div><h1>Ñan Alerta</h1><p class="sub">Alerta temprana de huaicos y vías · Callejón de Huaylas, Áncash · IA + GFS a 3 km</p></div>
+  </div>
+  <div class="chips">
+    <label class="chip sel" title="Boletín"><span class="punto"></span><select id="boletin" aria-label="Boletín"></select></label>
+    <span class="chip" id="chip-hora"></span>
+  </div>
+</header>
+<nav class="tabs" id="tabs" aria-label="Pantallas"></nav>
+<main id="vista"></main>
+<div id="mapa-casa" hidden><div id="mapa" class="mapa"></div></div>
+<footer class="pie">GFS + modelo PUCPandas de 3 km · Prototipo: no reemplaza los avisos de SENAMHI ni de INDECI<span class="largo"> · Hackathon IA PUCP 2026 · <a href="https://github.com/miembro8/nanAlerta" target="_blank" rel="noopener">Código</a></span></footer>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
